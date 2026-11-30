@@ -10,12 +10,6 @@ My main project follows two rules: it runs on your own machine, and it respects 
   hard-of-hearing people, and with screen-reader, keyboard-only and high-contrast use in mind from the start. More
   languages, translation and Linux support are planned for later stages.
 
-**How I work**
-
-- Privacy by design: local processing, no telemetry.
-- Accessibility is a requirement, not an extra.
-- Changes are reviewed and tested before they ship; quality over speed.
-
 **Status**
 
 I am just getting started. The main project is still private while the foundations are built and
